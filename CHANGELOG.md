@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.2](https://github.com/go-mailx/mailx-smtp/compare/v1.1.1...v1.1.2) (2026-12-10)
+
+
+### Other
+
+* **deps:** update actions/setup-go action to v7.1.0 ([#24](https://github.com/go-mailx/mailx-smtp/issues/24)) ([f03a2c3](https://github.com/go-mailx/mailx-smtp/commit/f03a2c3c9b6a8ded5720b053caa5da89bd2a86a9))
+* **deps:** update dependency go to v1.27.4 ([#22](https://github.com/go-mailx/mailx-smtp/issues/22)) ([4001baa](https://github.com/go-mailx/mailx-smtp/commit/4001baa47363d27cc86e054509ad210b9cae4fca))
+* **deps:** update dependency go to v1.27.5 ([#26](https://github.com/go-mailx/mailx-smtp/issues/26)) ([1373428](https://github.com/go-mailx/mailx-smtp/commit/13734287cf8de4ca4aa51c81bfa07b2d08e34490))
+* **deps:** update dependency golangci-lint to v2.16.0 ([#28](https://github.com/go-mailx/mailx-smtp/issues/28)) ([652f4b8](https://github.com/go-mailx/mailx-smtp/commit/652f4b8ff61cf76c8f311fb8df663c98b3c11aad))
+* **deps:** update dependency golangci/golangci-lint to v2.16.0 ([#29](https://github.com/go-mailx/mailx-smtp/issues/29)) ([4be3d30](https://github.com/go-mailx/mailx-smtp/commit/4be3d3037f11dbf23f268737f6b87ae9f5fd88f8))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([#25](https://github.com/go-mailx/mailx-smtp/issues/25)) ([89f9c4f](https://github.com/go-mailx/mailx-smtp/commit/89f9c4fee9a49924be5c3e3c215835d9e8addfc2))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#27](https://github.com/go-mailx/mailx-smtp/issues/27)) ([4c72e59](https://github.com/go-mailx/mailx-smtp/commit/4c72e59e0c5126cf840efdfbb55fb8581a45cb23))
+
 ## [1.1.1](https://github.com/go-mailx/mailx-smtp/compare/v1.1.0...v1.1.1) (2026-11-09)
 
 
